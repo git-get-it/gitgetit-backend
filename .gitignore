@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local application data
+*.sqlite
+*.sqlite3
+*.db
+
+# Build and packaging outputs
+build/
+dist/
+*.spec
+*.partial
+
+# IDE and OS files
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store

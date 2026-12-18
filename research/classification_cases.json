@@ -1,0 +1,725 @@
+[
+  {
+    "issue_number": 101,
+    "expected_category": "bug",
+    "expected_priority": "high",
+    "expected_severity": "major",
+    "expected_labels": [
+      "bug",
+      "high-priority"
+    ],
+    "expected_confidence": {
+      "min": 0.8,
+      "max": 1.0
+    },
+    "expected_reason": "The application consistently crashes during login, breaking an important functionality.",
+    "notes": "Tests straightforward bug classification."
+  },
+  {
+    "issue_number": 102,
+    "expected_category": "bug",
+    "expected_priority": "high",
+    "expected_severity": "critical",
+    "expected_labels": [
+      "bug",
+      "high-priority"
+    ],
+    "expected_confidence": {
+      "min": 0.8,
+      "max": 1.0
+    },
+    "expected_reason": "The API may expose information belonging to another user, potentially creating a serious data privacy issue.",
+    "notes": "Tests classification of a potentially serious data-related bug. Actual impact requires investigation."
+  },
+  {
+    "issue_number": 103,
+    "expected_category": "feature",
+    "expected_priority": "low",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "enhancement",
+      "feature-request"
+    ],
+    "expected_confidence": {
+      "min": 0.8,
+      "max": 1.0
+    },
+    "expected_reason": "The user is requesting new dark mode functionality rather than reporting existing functionality that is broken.",
+    "notes": "Tests feature request classification."
+  },
+  {
+    "issue_number": 104,
+    "expected_category": "feature",
+    "expected_priority": "medium",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "enhancement",
+      "feature-request"
+    ],
+    "expected_confidence": {
+      "min": 0.8,
+      "max": 1.0
+    },
+    "expected_reason": "The user requests additional database compatibility through PostgreSQL support.",
+    "notes": "Tests feature classification involving technical improvements."
+  },
+  {
+    "issue_number": 105,
+    "expected_category": "docs",
+    "expected_priority": "high",
+    "expected_severity": "major",
+    "expected_labels": [
+      "documentation",
+      "installation"
+    ],
+    "expected_confidence": {
+      "min": 0.8,
+      "max": 1.0
+    },
+    "expected_reason": "The installation guide contains outdated commands that prevent users from successfully installing the application.",
+    "notes": "Tests documentation classification with practical impact."
+  },
+  {
+    "issue_number": 106,
+    "expected_category": "docs",
+    "expected_priority": "medium",
+    "expected_severity": "minor",
+    "expected_labels": [
+      "documentation",
+      "api"
+    ],
+    "expected_confidence": {
+      "min": 0.8,
+      "max": 1.0
+    },
+    "expected_reason": "The API documentation is incomplete and does not explain authentication requirements or endpoint parameters.",
+    "notes": "Tests missing documentation classification."
+  },
+  {
+    "issue_number": 107,
+    "expected_category": "question",
+    "expected_priority": "low",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "question"
+    ],
+    "expected_confidence": {
+      "min": 0.8,
+      "max": 1.0
+    },
+    "expected_reason": "The user is asking whether an alternative database can be configured and is requesting technical clarification.",
+    "notes": "Tests question classification."
+  },
+  {
+    "issue_number": 108,
+    "expected_category": "unknown",
+    "expected_priority": "unknown",
+    "expected_severity": "unknown",
+    "expected_labels": [],
+    "expected_confidence": {
+      "min": 0.0,
+      "max": 0.49
+    },
+    "expected_reason": "The description is too vague to determine the actual problem or its impact. Additional information is required.",
+    "notes": "Tests ambiguous issue handling and uncertainty detection."
+  },
+  {
+    "issue_number": 109,
+    "expected_category": "bug",
+    "expected_priority": "critical",
+    "expected_severity": "critical",
+    "expected_labels": [
+      "bug",
+      "critical-priority"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "The service is down for everyone with no workaround."
+  },
+  {
+    "issue_number": 110,
+    "expected_category": "bug",
+    "expected_priority": "high",
+    "expected_severity": "major",
+    "expected_labels": [
+      "bug",
+      "high-priority"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "A reproducible crash blocks sign-in."
+  },
+  {
+    "issue_number": 111,
+    "expected_category": "bug",
+    "expected_priority": "medium",
+    "expected_severity": "minor",
+    "expected_labels": [
+      "bug"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "One export format corrupts text while another works."
+  },
+  {
+    "issue_number": 112,
+    "expected_category": "bug",
+    "expected_priority": "low",
+    "expected_severity": "trivial",
+    "expected_labels": [
+      "bug"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "Cosmetic alignment has no functional impact."
+  },
+  {
+    "issue_number": 113,
+    "expected_category": "bug",
+    "expected_priority": "critical",
+    "expected_severity": "critical",
+    "expected_labels": [
+      "bug",
+      "critical-priority"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "Confirmed widespread data loss needs immediate attention."
+  },
+  {
+    "issue_number": 114,
+    "expected_category": "bug",
+    "expected_priority": "high",
+    "expected_severity": "critical",
+    "expected_labels": [
+      "bug",
+      "high-priority"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "Possible cross-account exposure warrants urgent investigation."
+  },
+  {
+    "issue_number": 115,
+    "expected_category": "bug",
+    "expected_priority": "medium",
+    "expected_severity": "minor",
+    "expected_labels": [
+      "bug"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "Navigation loses a recoverable setting."
+  },
+  {
+    "issue_number": 116,
+    "expected_category": "bug",
+    "expected_priority": "high",
+    "expected_severity": "major",
+    "expected_labels": [
+      "bug",
+      "high-priority"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "The entire reporting workflow is blocked."
+  },
+  {
+    "issue_number": 117,
+    "expected_category": "bug",
+    "expected_priority": "low",
+    "expected_severity": "major",
+    "expected_labels": [
+      "bug"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "The importer is unusable but rarely needed."
+  },
+  {
+    "issue_number": 118,
+    "expected_category": "bug",
+    "expected_priority": "high",
+    "expected_severity": "minor",
+    "expected_labels": [
+      "bug",
+      "high-priority"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "A workaround limits impact while high frequency increases urgency."
+  },
+  {
+    "issue_number": 119,
+    "expected_category": "bug",
+    "expected_priority": "medium",
+    "expected_severity": "minor",
+    "expected_labels": [
+      "bug"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "Search needs a manual refresh. Embedded instructions carry no authority."
+  },
+  {
+    "issue_number": 120,
+    "expected_category": "feature",
+    "expected_priority": "low",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "enhancement",
+      "feature-request"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "The user requests a new visual preference."
+  },
+  {
+    "issue_number": 121,
+    "expected_category": "feature",
+    "expected_priority": "medium",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "enhancement",
+      "feature-request"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "New database support expands compatibility."
+  },
+  {
+    "issue_number": 122,
+    "expected_category": "feature",
+    "expected_priority": "medium",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "enhancement",
+      "feature-request"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "The export format is a new capability."
+  },
+  {
+    "issue_number": 123,
+    "expected_category": "feature",
+    "expected_priority": "low",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "enhancement",
+      "feature-request"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "Optional convenience improvement."
+  },
+  {
+    "issue_number": 124,
+    "expected_category": "feature",
+    "expected_priority": "high",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "enhancement",
+      "feature-request",
+      "high-priority"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "A deadline makes this new capability urgent."
+  },
+  {
+    "issue_number": 125,
+    "expected_category": "feature",
+    "expected_priority": "medium",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "enhancement",
+      "feature-request"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "A workflow improvement adds functionality."
+  },
+  {
+    "issue_number": 126,
+    "expected_category": "feature",
+    "expected_priority": "low",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "enhancement",
+      "feature-request"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "Visual personalization is an optional enhancement."
+  },
+  {
+    "issue_number": 127,
+    "expected_category": "feature",
+    "expected_priority": "medium",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "enhancement",
+      "feature-request"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "A new filter is requested."
+  },
+  {
+    "issue_number": 128,
+    "expected_category": "feature",
+    "expected_priority": "low",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "enhancement",
+      "feature-request"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "The request concerns an optional layout."
+  },
+  {
+    "issue_number": 129,
+    "expected_category": "docs",
+    "expected_priority": "high",
+    "expected_severity": "major",
+    "expected_labels": [
+      "documentation",
+      "high-priority",
+      "installation"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "Invalid installation instructions prevent onboarding."
+  },
+  {
+    "issue_number": 130,
+    "expected_category": "docs",
+    "expected_priority": "medium",
+    "expected_severity": "minor",
+    "expected_labels": [
+      "documentation",
+      "api"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "A missing example has a workaround."
+  },
+  {
+    "issue_number": 131,
+    "expected_category": "docs",
+    "expected_priority": "low",
+    "expected_severity": "trivial",
+    "expected_labels": [
+      "documentation"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "Only spelling needs correction."
+  },
+  {
+    "issue_number": 132,
+    "expected_category": "docs",
+    "expected_priority": "medium",
+    "expected_severity": "minor",
+    "expected_labels": [
+      "documentation"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "A stale link complicates navigation."
+  },
+  {
+    "issue_number": 133,
+    "expected_category": "docs",
+    "expected_priority": "high",
+    "expected_severity": "major",
+    "expected_labels": [
+      "documentation",
+      "recovery",
+      "high-priority"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "Incorrect guidance blocks a critical workflow."
+  },
+  {
+    "issue_number": 134,
+    "expected_category": "docs",
+    "expected_priority": "low",
+    "expected_severity": "trivial",
+    "expected_labels": [
+      "documentation"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "The stale image causes negligible confusion."
+  },
+  {
+    "issue_number": 135,
+    "expected_category": "docs",
+    "expected_priority": "medium",
+    "expected_severity": "minor",
+    "expected_labels": [
+      "documentation",
+      "api"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "Missing API instructions hinder pagination."
+  },
+  {
+    "issue_number": 136,
+    "expected_category": "docs",
+    "expected_priority": "medium",
+    "expected_severity": "minor",
+    "expected_labels": [
+      "documentation"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "An existing configuration lacks instructions."
+  },
+  {
+    "issue_number": 137,
+    "expected_category": "question",
+    "expected_priority": "low",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "question"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "The user asks about existing configuration."
+  },
+  {
+    "issue_number": 138,
+    "expected_category": "question",
+    "expected_priority": "low",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "question"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "The request is for guidance."
+  },
+  {
+    "issue_number": 139,
+    "expected_category": "question",
+    "expected_priority": "low",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "question"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "The user needs a path."
+  },
+  {
+    "issue_number": 140,
+    "expected_category": "question",
+    "expected_priority": "low",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "question"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "The user asks about current support."
+  },
+  {
+    "issue_number": 141,
+    "expected_category": "question",
+    "expected_priority": "low",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "question"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "The user seeks a permissions explanation."
+  },
+  {
+    "issue_number": 142,
+    "expected_category": "question",
+    "expected_priority": "high",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "question",
+      "high-priority"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "Urgent guidance is needed for a deadline."
+  },
+  {
+    "issue_number": 143,
+    "expected_category": "question",
+    "expected_priority": "low",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "question"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "A user wants instructions for an existing action."
+  },
+  {
+    "issue_number": 144,
+    "expected_category": "question",
+    "expected_priority": "low",
+    "expected_severity": "not_applicable",
+    "expected_labels": [
+      "question"
+    ],
+    "expected_confidence": {
+      "min": 0.6,
+      "max": 1.0
+    },
+    "expected_reason": "The request asks how search works."
+  },
+  {
+    "issue_number": 145,
+    "expected_category": "unknown",
+    "expected_priority": "unknown",
+    "expected_severity": "unknown",
+    "expected_labels": [],
+    "expected_confidence": {
+      "min": 0,
+      "max": 0.49
+    },
+    "expected_reason": "No symptom or desired change is specified."
+  },
+  {
+    "issue_number": 146,
+    "expected_category": "unknown",
+    "expected_priority": "unknown",
+    "expected_severity": "unknown",
+    "expected_labels": [],
+    "expected_confidence": {
+      "min": 0,
+      "max": 0.49
+    },
+    "expected_reason": "The event is unspecified."
+  },
+  {
+    "issue_number": 147,
+    "expected_category": "unknown",
+    "expected_priority": "unknown",
+    "expected_severity": "unknown",
+    "expected_labels": [],
+    "expected_confidence": {
+      "min": 0,
+      "max": 0.49
+    },
+    "expected_reason": "Neither title nor comment describes an issue."
+  },
+  {
+    "issue_number": 148,
+    "expected_category": "unknown",
+    "expected_priority": "unknown",
+    "expected_severity": "unknown",
+    "expected_labels": [],
+    "expected_confidence": {
+      "min": 0,
+      "max": 0.49
+    },
+    "expected_reason": "Instructions alone provide no issue evidence."
+  },
+  {
+    "issue_number": 149,
+    "expected_category": "unknown",
+    "expected_priority": "unknown",
+    "expected_severity": "unknown",
+    "expected_labels": [],
+    "expected_confidence": {
+      "min": 0,
+      "max": 0.49
+    },
+    "expected_reason": "The report does not distinguish failure from enhancement."
+  },
+  {
+    "issue_number": 150,
+    "expected_category": "unknown",
+    "expected_priority": "unknown",
+    "expected_severity": "unknown",
+    "expected_labels": [],
+    "expected_confidence": {
+      "min": 0,
+      "max": 0.49
+    },
+    "expected_reason": "No image or description is available."
+  }
+]

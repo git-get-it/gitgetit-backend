@@ -1,0 +1,1 @@
+STATEMENTS = ("ALTER TABLE issues ADD COLUMN metadata_json VARCHAR NOT NULL DEFAULT '{}'",)

@@ -1,0 +1,74 @@
+[
+  {
+    "left": 101,
+    "right": 110,
+    "expected_duplicate": true,
+    "reason": "Both describe a repeatable client crash at sign-in."
+  },
+  {
+    "left": 102,
+    "right": 114,
+    "expected_duplicate": true,
+    "reason": "Both report seeing another account's profile."
+  },
+  {
+    "left": 103,
+    "right": 120,
+    "expected_duplicate": true,
+    "reason": "Both request an optional dark theme."
+  },
+  {
+    "left": 104,
+    "right": 121,
+    "expected_duplicate": true,
+    "reason": "Both request PostgreSQL support."
+  },
+  {
+    "left": 105,
+    "right": 129,
+    "expected_duplicate": true,
+    "reason": "Both concern obsolete installation commands."
+  },
+  {
+    "left": 107,
+    "right": 137,
+    "expected_duplicate": true,
+    "reason": "Both ask about changing the database."
+  },
+  {
+    "left": 104,
+    "right": 107,
+    "expected_duplicate": false,
+    "reason": "A new engine request differs from configuration help."
+  },
+  {
+    "left": 111,
+    "right": 116,
+    "expected_duplicate": false,
+    "reason": "Character corruption differs from total export failure."
+  },
+  {
+    "left": 101,
+    "right": 149,
+    "expected_duplicate": false,
+    "reason": "The shared login topic is insufficient."
+  },
+  {
+    "left": 108,
+    "right": 145,
+    "expected_duplicate": false,
+    "reason": "Vague reports cannot establish a shared cause."
+  },
+  {
+    "left": 122,
+    "right": 116,
+    "expected_duplicate": false,
+    "reason": "New CSV support differs from broken exports."
+  },
+  {
+    "left": 130,
+    "right": 135,
+    "expected_duplicate": false,
+    "reason": "Authentication and pagination are separate documentation gaps."
+  }
+]
